@@ -47,7 +47,7 @@ export function Contact() {
         </div>
 
         <div className="pt-12 border-t border-border">
-          <p className="text-sm text-muted-foreground">© 2025 Sardar. Built with React, Next.js, and Tailwind CSS.</p>
+          <p className="text-sm text-muted-foreground">© 2026 Sardar. Built with V0.</p>
         </div>
       </div>
     </section>

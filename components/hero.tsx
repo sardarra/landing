@@ -16,10 +16,10 @@ export function Hero() {
           Hi, I'm <span className="bg-gradient-to-r from-primary to-accent bg-clip-text text-transparent">Sardar Rahman 👋</span>
         </h1>
         <h2 className="text-2xl md:text-3xl font-light text-muted-foreground mb-6">
-          I build full-stack applications with code
+          I build full-stack applications
         </h2>
         <p className="text-lg text-muted-foreground max-w-2xl mx-auto mb-8 leading-relaxed">
-        Computer Science student at UMass Amherst (Honors) with a minor in Business. I care about clean architecture, meaningful UX, and building things that actually ship — from productivity tools to AI-powered web apps.
+        Honors Computer Science student (C.O. 2029) at UMass Amherst with a minor in Business. I've made web apps and am exploring computer vision, AI, embedded systems, and more!
         </p>
 
         <div className="flex flex-col sm:flex-row gap-4 justify-center mb-16">

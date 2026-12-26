@@ -6,18 +6,23 @@ const skillCategories = [
   {
     name: "Frontend",
     icon: Code2,
-    skills: ["React", "JavaScript","HTML", "CSS"],
+    skills: ["React", "JavaScript","HTML", "CSS", "Next.js", "TypeScript"],
   },
   {
     name: "Backend",
     icon: Palette,
-    skills: ["Python", "Node.js", "Express.js", "Flask", "MongoDB"],
+    skills: ["Python", "Node.js", "Express.js", "Flask", "MongoDB", "PostgreSQL", "Supabase"],
   },
   {
     name: "Design",
     icon: Pencil,
     skills: ["UI/UX Design", "Figma", "Testing and Debugging", "Design Systems", "Rest APIs"],
   },
+  {
+    name: "Systems", 
+    icon: Code2,
+    skills: ["Threading", "Processes", "Networking", "C", "Rust"],
+  }
 ]
 
 export function Skills() {

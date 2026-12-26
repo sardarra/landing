@@ -16,6 +16,13 @@ const projects = [
 
   },
   {
+    title: "Youville",
+    description: "An app that visually shows you your personal life aspects you share with companies, according to their privacy policies.",
+    tech: ["Next.js", "TypeScript", "Supabase", "Gemini API"],
+    link: "https://youville.vercel.app",
+    github: "https://github.com/sardarra/Youville",
+  },
+  {
     title: "Enfokado",
     description:
       "An innovative productivity tool that helps you stay focused and productive. Built with React and modern web technologies.",
@@ -40,7 +47,7 @@ const projects = [
   },
   {
     title: "MassPath",
-    description: "A calorie counter designed for UMass Amherst students that allows them to track their calories and macros of foods available at UMass Dining Halls.",
+    description: "A calorie counter designed for UMass Amherst students that allows them to track their calories and macros of foods available at UMass Dining Halls. Built during HackUMass 2025.",
     tech: ["React", "JavaScript", "Flask", "Python"],
     link: "https://github.com/chauvihue/mass_path",
     github: "https://github.com/chauvihue/mass_path",
